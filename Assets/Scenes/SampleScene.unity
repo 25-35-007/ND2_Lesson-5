@@ -719,7 +719,7 @@ Transform:
   m_GameObject: {fileID: 1312463600}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.48333, y: 0.12926, z: -0.12808}
+  m_LocalPosition: {x: 0.04, y: 0.12926, z: -0.15}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -776,7 +776,7 @@ MonoBehaviour:
   _lookTarget: {fileID: 1531161266}
   _bulletPrehub: {fileID: 8144407990777304816, guid: 874fc0f48b2029e4d9beb54a80ea8f70, type: 3}
   _shotPoint: {fileID: 1556843231}
-  _shotPower: 10
+  _shotPower: 500
 --- !u!1 &1531161265
 GameObject:
   m_ObjectHideFlags: 0
@@ -912,6 +912,52 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1556843230}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1708451931
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1708451932}
+  - component: {fileID: 1708451933}
+  m_Layer: 0
+  m_Name: EnemySpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1708451932
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1708451931}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -22.94915, y: 0, z: 3.89333}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1708451933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1708451931}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 187c4b49f245e674d9ef3f252b5c2022, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy
+  _spawnPrefab: {fileID: 3840770691975807164, guid: 4bb93ca3f33ebe745ad67f66c6e451a8, type: 3}
+  _spawnInterval: 0.5
 --- !u!1 &1917717506
 GameObject:
   m_ObjectHideFlags: 0
@@ -977,3 +1023,4 @@ SceneRoots:
   - {fileID: 1457130847}
   - {fileID: 1312463604}
   - {fileID: 1531161266}
+  - {fileID: 1708451932}
